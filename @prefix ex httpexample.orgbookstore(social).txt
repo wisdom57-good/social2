@@ -1,0 +1,74 @@
+@prefix ex: <http://example.org/bookstore/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+### (1) 세계화 시대, 지리의 힘 [9사(지리)01]
+ex:Standard_Geo_01_01 a ex:AchievementStandard ;
+    dc:title "세계 여러 지역의 특성 추론" ;
+    ex:recommendedBook ex:Book_Geo_01_A, ex:Book_Geo_01_B, ex:Book_Geo_01_C .
+
+ex:Book_Geo_01_A a schema:Book ;
+    dc:title "지리의 힘" ;
+    schema:url <http://www.yes24.com/Product/Goods/30415309> .
+
+ex:Book_Geo_01_B a schema:Book ;
+    dc:title "지리적 상상력" ;
+    schema:url <http://www.yes24.com/Product/Goods/102379361> .
+
+ex:Book_Geo_01_C a schema:Book ;
+    dc:title "지도로 보는 세계" ;
+    schema:url <http://www.yes24.com/Product/Goods/67425176> .
+
+### (2) 아시아 [9사(지리)02]
+ex:Standard_Geo_02_01 a ex:AchievementStandard ;
+    dc:title "아시아의 문화와 인구 특징" ;
+    ex:recommendedBook ex:Book_Geo_02_A, ex:Book_Geo_02_B, ex:Book_Geo_02_C .
+
+ex:Book_Geo_02_A a schema:Book ;
+    dc:title "아시아 다문화 여행" ;
+    schema:url <http://www.yes24.com/Product/Goods/15291261> .
+
+ex:Book_Geo_02_B a schema:Book ;
+    dc:title "인구의 힘" ;
+    schema:url <http://www.yes24.com/Product/Goods/91790400> .
+
+ex:Book_Geo_02_C a schema:Book ;
+    dc:title "청소년을 위한 아시아사" ;
+    schema:url <http://www.yes24.com/Product/Goods/61798544> .
+
+---
+
+### (8) 경제생활과 선택 [9사(일사)08]
+ex:Standard_Soc_08_01 a ex:AchievementStandard ;
+    dc:title "합리적 선택과 금융 생활" ;
+    ex:recommendedBook ex:Book_Soc_08_A, ex:Book_Soc_08_B, ex:Book_Soc_08_C .
+
+ex:Book_Soc_08_A a schema:Book ;
+    dc:title "경제학이 필요한 순간" ;
+    schema:url <http://www.yes24.com/Product/Goods/91515234> .
+
+ex:Book_Soc_08_B a schema:Book ;
+    dc:title "열두 살 경제 왕" ;
+    schema:url <http://www.yes24.com/Product/Goods/108500473> .
+
+ex:Book_Soc_08_C a schema:Book ;
+    dc:title "최진기의 생존 경제" ;
+    schema:url <http://www.yes24.com/Product/Goods/3342598> .
+
+### (3) 민주주의와 시민 [9사(일사)03]
+ex:Standard_Soc_03_01 a ex:AchievementStandard ;
+    dc:title "민주주의의 의미와 원리" ;
+    ex:recommendedBook ex:Book_Soc_03_A, ex:Book_Soc_03_B, ex:Book_Soc_03_C .
+
+ex:Book_Soc_03_A a schema:Book ;
+    dc:title "민주주의를 부탁해" ;
+    schema:url <http://www.yes24.com/Product/Goods/13364234> .
+
+ex:Book_Soc_03_B a schema:Book ;
+    dc:title "청소년을 위한 정치학" ;
+    schema:url <http://www.yes24.com/Product/Goods/110243405> .
+
+ex:Book_Soc_03_C a schema:Book ;
+    dc:title "법정에 선 민주주의" ;
+    schema:url <http://www.yes24.com/Product/Goods/101886280> .
